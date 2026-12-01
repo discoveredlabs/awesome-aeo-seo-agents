@@ -111,6 +111,8 @@ MCP servers exposing SEO and AI visibility data to AI coding assistants and agen
 
 - [mcp-seo-marketing](https://github.com/ezbiz-services/mcp-seo-marketing) - TypeScript. AI-powered SEO and marketing intelligence MCP covering keyword research, SERP analysis, backlink checking, and on-page signals including keyword density, readability, structure, and meta tags.
 
+- [vaneform-mcp](https://github.com/vaneform/vaneform-mcp) — TypeScript, 2 stars, MIT. Exposes Vaneform estimated monthly visits, month-over-month traffic changes, country breakdown, traffic sources, and domain comparison data to AI agents via Streamable HTTP or local stdio MCP.
+
 **Note:** Discovered Labs maintains an internal MCP server available inside Claude Desktop and Cursor for AEO-specific workflows - prompt hygiene checks, citation auditing, Reddit opportunity scoring, and live engine querying. No public repository.
 
 ---
