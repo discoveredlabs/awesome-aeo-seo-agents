@@ -93,6 +93,8 @@ MCP servers exposing SEO and AI visibility data to AI coding assistants and agen
 
 - [ai-brand-monitor-mcp](https://github.com/khadinakbarlabs/ai-brand-monitor-mcp) - TypeScript, 56 stars, MIT. MCP server tracking brand visibility across Perplexity, ChatGPT, Claude, and Gemini from inside any MCP-compatible agent, with domain citation detection, competitor co-mention analysis, and a 0-100 GEO visibility score with actionable recommendations.
 
+- [opazu-check](https://github.com/borys-ctrl/opazu-check) - JavaScript, MIT. CLI, Claude Code plugin and Gemini CLI extension for the hosted Opazu MCP server: asks ChatGPT, Gemini, Perplexity, Claude and Grok unbranded buyer questions and returns how often a product is named, which competitors are named instead and which sites the engines read, plus a free AI-crawler readiness check that can fail a CI build.
+
 - [dataforseo-mcp-server](https://github.com/dataforseo/mcp-server-typescript) - TypeScript. Official DataForSEO MCP server exposing SERP results, keyword metrics, backlink data, and site audit endpoints; the authoritative integration point for agent pipelines using DataForSEO APIs.
 
 - [seo-mcp](https://github.com/cnych/seo-mcp) - Python, 248 stars. Free MCP powered by Ahrefs public data for backlink analysis, keyword ideas, traffic estimation, and domain metrics, with automatic CAPTCHA solving and response caching requiring no paid API key for the free tier.
