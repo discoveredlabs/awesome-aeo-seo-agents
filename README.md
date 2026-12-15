@@ -134,6 +134,8 @@ Pre-built skill packages installable into AI coding assistants for SEO and GEO c
 - [web-analytics-agent-skill](https://github.com/SeoToolkit/web-analytics-agent-skill) - Python, 19 stars. Connects GSC, GA4, and Bing Webmaster APIs directly to Claude Code and compatible agents, surfacing keyword performance, crawl errors, click data, and analytics metrics in natural language as an essential data-layer skill for any automated SEO workflow.
 
 ---
+- [SeoByAgents](https://github.com/SeoByAgents/seobyagents) - JavaScript client and Markdown skills, 0 stars, MIT; guides agents through cost-estimated AI-visibility, keyword and competitor research using a proprietary hosted MCP and paid data credits.
+
 
 ## Content Generation & Research Automation
 
