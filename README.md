@@ -132,6 +132,7 @@ Pre-built skill packages installable into AI coding assistants for SEO and GEO c
 - [NotFair](https://github.com/nowork-studio/NotFair) - TypeScript, 3K stars. Claude Code skills covering SEO, GEO, Google Ads, and Meta Ads via agent-native commands, useful for teams wanting cross-channel marketing automation including AI search visibility in a single skill package.
 
 - [web-analytics-agent-skill](https://github.com/SeoToolkit/web-analytics-agent-skill) - Python, 19 stars. Connects GSC, GA4, and Bing Webmaster APIs directly to Claude Code and compatible agents, surfacing keyword performance, crawl errors, click data, and analytics metrics in natural language as an essential data-layer skill for any automated SEO workflow.
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Markdown, 85 stars, MIT. Builds a per-engine AI visibility map in Claude Code that labels estimates from public evidence and distinguishes them from optional connected Ahrefs observations.
 
 ---
 
