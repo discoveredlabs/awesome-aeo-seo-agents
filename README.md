@@ -111,6 +111,8 @@ MCP servers exposing SEO and AI visibility data to AI coding assistants and agen
 
 - [mcp-seo-marketing](https://github.com/ezbiz-services/mcp-seo-marketing) - TypeScript. AI-powered SEO and marketing intelligence MCP covering keyword research, SERP analysis, backlink checking, and on-page signals including keyword density, readability, structure, and meta tags.
 
+- [geo-seo-mcp](https://github.com/R7lab/geo-seo-mcp) - Python, 0 stars, MIT. Zero-API-key stdlib MCP server (stdio, Streamable HTTP, GHCR OCI) exposing 4 tools for GEO/AEO readiness audits, RFC 9309 AI crawler robots.txt evaluation, llms.txt/llms-full.txt grading, and ready-to-deploy schema/robots/llms.txt patch generation with SSRF IP pinning.
+
 **Note:** Discovered Labs maintains an internal MCP server available inside Claude Desktop and Cursor for AEO-specific workflows - prompt hygiene checks, citation auditing, Reddit opportunity scoring, and live engine querying. No public repository.
 
 ---
